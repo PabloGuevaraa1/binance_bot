@@ -1,0 +1,227 @@
+2026-02-07 12:17:51,639 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-07 12:17:51,641 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-07 12:17:53,380 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-07 12:17:53,380 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-07 12:17:53,380 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 12:17:56,949 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 12:17:57,422 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 12:18:13,395 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 12:18:15,724 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-07 12:18:15,976 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-07 12:18:16,457 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 12:18:18,727 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 12:18:19,064 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 12:18:35,588 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 12:19:01,353 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 12:19:03,528 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 12:19:03,830 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 12:19:17,182 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 12:19:18,001 | INFO | [MAIN] ⚡ SEÑAL APROBADA: GAMMA (SHORT)
+2026-02-07 12:19:18,889 | ERROR | [EVAL] ❌ ADVERTENCIA: Error registrando entrada: 'id'
+2026-02-07 12:19:19,141 | INFO | [OM] ⏳ Orden enviada (104662643). Esperando fill...
+2026-02-07 12:19:19,393 | INFO | [OM] ✅ POSICIÓN CONFIRMADA @ 113.73
+2026-02-07 12:19:24,628 | ERROR | [OM] ❌ ADVERTENCIA: 🚨 CRÍTICO: FALLO SL. CERRANDO POSICIÓN.
+2026-02-07 12:19:25,365 | INFO | [OM] 🏳️ Cierre Total (EMERGENCY_SL_FAIL)
+2026-02-07 12:19:45,496 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 12:19:47,653 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 12:19:47,938 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 12:20:01,106 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 12:20:13,007 | ERROR | [RED] ❌ ADVERTENCIA: ⚠️ Conexión Perdida: API Price Zero. Entrando en modo RECONEXIÓN...
+2026-02-07 18:32:57,641 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-07 18:32:57,642 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-07 18:32:59,402 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-07 18:32:59,403 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-07 18:32:59,403 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:33:03,810 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:33:04,156 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:33:18,286 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:33:20,625 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-07 18:33:21,228 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-07 18:33:22,048 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:33:24,456 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:33:24,772 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:33:36,272 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:34:03,538 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:34:05,735 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:34:06,028 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:34:17,858 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:34:40,127 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:34:42,957 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:34:43,252 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:34:54,443 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:35:16,823 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:35:19,175 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:35:19,448 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:35:39,500 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:36:21,906 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:36:27,602 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-07 18:36:28,411 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:37:02,079 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:37:03,873 | INFO | [MAIN] ⚡ SEÑAL APROBADA: GAMMA (LONG)
+2026-02-07 18:37:05,277 | ERROR | [EVAL] ❌ ADVERTENCIA: Error registrando entrada: 'id'
+2026-02-07 18:37:05,516 | INFO | [OM] ⏳ Orden enviada (104835181). Esperando fill...
+2026-02-07 18:37:05,805 | INFO | [OM] ✅ POSICIÓN CONFIRMADA @ 115.31
+2026-02-07 18:37:11,790 | ERROR | [OM] ❌ ADVERTENCIA: 🚨 CRÍTICO: FALLO SL. CERRANDO POSICIÓN.
+2026-02-07 18:37:13,561 | INFO | [OM] 🏳️ Cierre Total (EMERGENCY_SL_FAIL)
+2026-02-07 18:37:46,226 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:37:51,532 | INFO | [DATA] 📥 Maestro actualizado (+834 velas).
+2026-02-07 18:37:52,338 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:38:23,466 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:38:57,394 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:38:59,334 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:39:39,809 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:39:41,680 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:40:14,883 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:40:20,415 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:40:21,227 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:40:54,068 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:41:27,417 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:41:29,363 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:42:09,133 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:42:14,293 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:42:15,032 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:42:46,252 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:43:19,255 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:43:20,782 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:43:53,573 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:43:55,292 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:44:33,397 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:44:38,456 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:44:39,332 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:45:10,050 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:45:43,210 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:45:48,433 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:45:49,144 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:46:20,616 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:46:52,942 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:46:54,404 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:47:32,159 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:47:36,574 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:47:37,239 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:48:05,555 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:48:37,598 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:48:39,017 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:49:09,502 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:49:10,848 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:49:47,435 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:49:48,732 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:50:20,590 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:50:25,648 | INFO | [DATA] 📥 Maestro actualizado (+3 velas).
+2026-02-07 18:50:26,270 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:50:54,111 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:51:25,025 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:51:26,711 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:52:03,218 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:52:04,618 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:52:34,554 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:52:39,024 | INFO | [DATA] 📥 Maestro actualizado (+1 velas).
+2026-02-07 18:52:39,630 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:53:08,014 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:53:39,500 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:53:40,827 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:54:18,623 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:54:23,051 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:54:23,630 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:54:54,888 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:55:25,535 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:55:30,440 | INFO | [DATA] 📥 Maestro actualizado (+1 velas).
+2026-02-07 18:55:31,027 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:56:00,193 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:56:31,108 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:56:36,184 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:56:36,893 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:57:07,506 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-07 18:57:44,664 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:57:46,486 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:58:16,028 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:58:17,566 | INFO | [DATA] ✅ Datos al día. No se requiere regeneración.
+2026-02-07 18:58:49,311 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-07 18:58:54,627 | INFO | [DATA] 📥 Maestro actualizado (+2 velas).
+2026-02-07 18:58:55,240 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-07 18:59:22,527 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:22:10,898 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-13 11:22:10,899 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-13 11:22:12,179 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-13 11:22:12,180 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-13 11:22:12,181 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:22:15,766 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:22:16,098 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:22:26,853 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:22:28,375 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-13 11:22:28,615 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-13 11:22:29,088 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:22:31,253 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:22:31,580 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:22:42,269 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:23:06,309 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:23:08,375 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:23:08,660 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:23:19,455 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:23:40,192 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:23:42,668 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:23:42,947 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:23:53,583 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:24:13,982 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:24:16,069 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:24:16,346 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:24:27,004 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:24:49,780 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-13 11:24:52,168 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-13 11:24:52,470 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-13 11:25:02,998 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-13 11:25:03,705 | INFO | [MAIN] ⚡ SEÑAL APROBADA: GAMMA (SHORT)
+2026-02-13 11:25:04,631 | ERROR | [EVAL] ❌ ADVERTENCIA: Error registrando entrada: 'id'
+2026-02-13 11:25:04,932 | INFO | [OM] ⏳ Orden enviada (109657094). Esperando fill...
+2026-02-13 11:25:05,241 | INFO | [OM] ✅ POSICIÓN CONFIRMADA @ 116.78
+2026-02-13 11:25:10,753 | ERROR | [OM] ❌ ADVERTENCIA: 🚨 CRÍTICO: FALLO SL. CERRANDO POSICIÓN.
+2026-02-13 11:25:11,998 | INFO | [OM] 🏳️ Cierre Total (EMERGENCY_SL_FAIL)
+2026-02-19 15:52:56,450 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-19 15:52:56,450 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-19 15:52:58,228 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-19 15:52:58,229 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-19 15:52:58,229 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-19 15:53:00,464 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-19 15:53:00,804 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-19 15:53:11,826 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-19 15:53:13,425 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-19 15:53:13,648 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-19 15:53:14,090 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-19 15:53:16,461 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-19 15:53:16,767 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-19 15:53:27,758 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-27 17:22:39,211 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-27 17:22:39,212 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-27 17:22:40,845 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-27 17:22:40,846 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-27 17:22:40,846 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:22:46,140 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-27 17:22:46,743 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-27 17:23:13,720 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-27 17:23:16,205 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-27 17:23:16,452 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-27 17:23:16,936 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:23:21,023 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-27 17:23:21,579 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-27 17:23:47,106 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-27 17:24:03,293 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:24:07,371 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-27 17:24:07,922 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-27 17:24:33,685 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-27 17:24:34,755 | INFO | [MAIN] ⚡ SEÑAL APROBADA: GAMMA (LONG)
+2026-02-27 17:24:36,066 | ERROR | [EVAL] ❌ ADVERTENCIA: Error registrando entrada: 'id'
+2026-02-27 17:24:36,802 | ERROR | [OM] ❌ ADVERTENCIA: ❌ Fallo API Entrada: -1021: Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-27 17:24:51,257 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:28:21,758 | INFO | [SYSTEM] 🚀 Iniciando SENTINEL PRO (GAMMA V4.6 + SMC SNIPER) v19.7-LIVE
+2026-02-27 17:28:21,759 | INFO | [SYSTEM] 🌍 Modo: TESTNET | Par: AAVEUSDT
+2026-02-27 17:28:23,638 | INFO | [API] Conexión Exitosa y Sincronizada.
+2026-02-27 17:28:23,638 | INFO | [MAIN] ⏳ Sincronizando datos históricos iniciales...
+2026-02-27 17:28:23,638 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:28:27,079 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-27 17:28:27,572 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-27 17:28:47,941 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.
+2026-02-27 17:28:50,161 | INFO | [MAIN] 🔎 Buscando posiciones huérfanas en Binance para adoptar...
+2026-02-27 17:28:50,398 | INFO | [SYSTEM] ✅ Sistema Operativo. Entrando en Bucle Principal.
+2026-02-27 17:28:50,872 | INFO | [DATA] 🔍 Verificando integridad de datos...
+2026-02-27 17:28:54,214 | INFO | [DATA] 📥 Maestro actualizado (+1000 velas).
+2026-02-27 17:28:54,640 | INFO | [DATA] 🔄 Regenerando multitemporalidad. Causa: Data Nueva
+2026-02-27 17:29:14,703 | INFO | [DATA] ✅ Infraestructura regenerada y sincronizada.

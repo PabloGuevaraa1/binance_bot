@@ -1,0 +1,21 @@
+{
+    "meta": {
+        "version": "1.0",
+        "descripcion": "Genoma Base para Estrategia SMC/Gamma Híbrida",
+        "fecha_creacion": "2026-01-10",
+        "estado": "EXPERIMENTAL"
+    },
+    "parametros": {
+        "peso_rsi": 0.3,
+        "peso_adx": 0.2,
+        "peso_volumen": 0.3,
+        "peso_tendencia_macro": 0.2,
+        "umbral_disparo": 75,
+        "filtro_divergencia": true
+    },
+    "rangos_busqueda": {
+        "nota": "Estos son los limites para la experimentacion del laboratorio",
+        "peso_rsi": [0.1, 0.9],
+        "umbral_disparo": [60, 85]
+    }
+}

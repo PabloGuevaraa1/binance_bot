@@ -1,0 +1,42 @@
+{
+    "fecha_optimizacion": "2026-01-11 01:02:43",
+    "total_estrategias_probadas": 576,
+    "top_3_candidatos": [
+        {
+            "dna": {
+                "peso_rsi": 0.1,
+                "peso_adx": 0.5,
+                "peso_volumen": 0.2,
+                "peso_tendencia_macro": 0.1,
+                "umbral_disparo": 65
+            },
+            "fidelidad": 65.22,
+            "aciertos": 135,
+            "total_muestras": 207
+        },
+        {
+            "dna": {
+                "peso_rsi": 0.1,
+                "peso_adx": 0.1,
+                "peso_volumen": 0.2,
+                "peso_tendencia_macro": 0.5,
+                "umbral_disparo": 65
+            },
+            "fidelidad": 62.32,
+            "aciertos": 129,
+            "total_muestras": 207
+        },
+        {
+            "dna": {
+                "peso_rsi": 0.7,
+                "peso_adx": 0.3,
+                "peso_volumen": 0.2,
+                "peso_tendencia_macro": 0.3,
+                "umbral_disparo": 65
+            },
+            "fidelidad": 56.04,
+            "aciertos": 116,
+            "total_muestras": 207
+        }
+    ]
+}
